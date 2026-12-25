@@ -10,11 +10,11 @@
 
 stdenv.mkDerivation rec {
   pname = "yandex-music";
-  version = "5.132.0";
+  version = "5.133.2";
 
   src = fetchurl {
     url = "https://desktop.app.music.yandex.net/stable/Yandex_Music_amd64_${version}.deb";
-    hash = "sha256-p/h2rzLNrm+wtJrp7+wL2ZsLhpIV8/KZRf6YFoqPl1E=";
+    hash = "sha256-Xib+MlSOs/ER//5StWEr9yz6tCt56uxZiMgpi75+d68=";
   };
 
   nativeBuildInputs = [
